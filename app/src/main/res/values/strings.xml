@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScrollFree</string>
+    <string name="tagline">Blocks Instagram Reels &amp; YouTube Shorts.\nEverything else keeps working.</string>
+
+    <string name="btn_setup">TAP TO\nSET UP</string>
+    <string name="btn_on">ON</string>
+    <string name="btn_off">OFF</string>
+
+    <string name="status_needs_setup">One-time setup needed</string>
+    <string name="status_on">Blocking is ON</string>
+    <string name="status_off">Blocking is OFF</string>
+    <string name="status_free_time">Free time — not blocking</string>
+    <string name="status_allowance_left">%1$s of Reels/Shorts left today</string>
+
+    <string name="hint_setup">Tap the button and allow ScrollFree\nin Accessibility settings.</string>
+    <string name="hint_on">Open Reels or Shorts and you\'ll be sent straight back.\nTap the button to pause.</string>
+    <string name="hint_off">Reels and Shorts are allowed right now.\nTap the button to block them again.</string>
+    <string name="hint_free_time">You\'re outside your blocking hours.\nBlocking starts again at %1$s.</string>
+    <string name="hint_allowance_left">Watch until your time runs out —\nthen Reels and Shorts get blocked.</string>
+    <string name="hint_allowance_used">Today\'s allowance is used up.\nIt resets at midnight.</string>
+
+    <string name="stats">Blocked today: %1$d   ·   All time: %2$d</string>
+    <string name="help_link">How does it work?</string>
+
+    <string name="n_minutes">%1$d minutes</string>
+    <string name="less_than_minute">Less than a minute</string>
+    <string name="n_min_short">%1$d min</string>
+
+    <!-- Daily allowance -->
+    <string name="allowance_title">Daily allowance</string>
+    <string name="allowance_none">None</string>
+    <string name="allowance_none_detail">Reels and Shorts are blocked straight away. Tap to allow a few minutes a day.</string>
+    <string name="allowance_used">Used today: %1$d of %2$d min · resets at midnight</string>
+    <string name="allowance_choice_none">None — block straight away</string>
+    <string name="allowance_choice">%1$d minutes a day</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">Schedule</string>
+    <string name="schedule_off_detail">Off — blocking works all day. Turn on to block only during certain hours (study, work or night).</string>
+    <string name="schedule_on_detail">Blocking only between these times. Outside them, Reels and Shorts are free.</string>
+    <string name="schedule_from">From  %1$s</string>
+    <string name="schedule_to">To  %1$s</string>
+    <string name="schedule_pick_start">Start blocking at</string>
+    <string name="schedule_pick_end">Stop blocking at</string>
+
+    <!-- Toasts from the blocker -->
+    <string name="toast_blocked">%1$s blocked — you\'ve got better things to do 💪</string>
+    <string name="toast_time_up">Time\'s up for %1$s today ⏰</string>
+    <string name="toast_one_minute">1 minute of %1$s left today</string>
+    <string name="toast_left">%1$s of %2$s left today</string>
+
+    <string name="setup_title">Allow ScrollFree</string>
+    <string name="setup_message">ScrollFree needs Accessibility permission so it can notice when Reels or Shorts open and press Back for you.\n\n1. Tap \"Open settings\".\n2. Find \"ScrollFree\" (it may be under \"Installed apps\" or \"Downloaded apps\").\n3. Turn it ON and confirm.\n\nIt only looks at Instagram and YouTube, and nothing leaves your phone.</string>
+    <string name="setup_restricted">Android 13+: if the switch is greyed out (\"Restricted setting\"), tap \"App info\" below, then the ⋮ menu (top right) → \"Allow restricted settings\", and try again.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="open_app_info">App info</string>
+
+    <string name="help_title">How ScrollFree works</string>
+    <string name="help_message">• Instagram: opening the Reels tab or a Reel sends you back to your feed.\n• YouTube: opening the Shorts tab or a Short sends you back. Normal videos play fine.\n• Stories, DMs, posts, search and regular videos are not blocked.\n\nDaily allowance: you can watch Reels/Shorts until today\'s minutes run out (Instagram and YouTube share one allowance). It resets at midnight.\n\nSchedule: when on, ScrollFree only blocks between the times you pick — e.g. 09:00–17:00 for study, or 22:00–07:00 for night. Outside those hours nothing is blocked and no allowance is used.\n\nScrollFree uses Android\'s Accessibility service only to detect the Reels/Shorts screen in those two apps. It has no internet permission, so nothing is collected or sent anywhere.</string>
+
+    <string name="service_label">ScrollFree blocker</string>
+    <string name="service_description">Detects Instagram Reels and YouTube Shorts and presses Back so you don\'t get stuck scrolling. Works only inside Instagram and YouTube. No data leaves your phone.</string>
+</resources>

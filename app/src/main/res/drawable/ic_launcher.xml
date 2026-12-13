@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Green circle with a white "no scrolling" phone mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M24,2a22,22 0,1 0,0.01 0z" />
+    <!-- phone outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,10h14a3,3 0,0 1,3 3v22a3,3 0,0 1,-3 3h-14a3,3 0,0 1,-3 -3v-22a3,3 0,0 1,3 -3zM17.5,13v22h13v-22z" />
+    <!-- slash -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M11.4,13.5l2.1,-2.1l23.1,23.1l-2.1,2.1z" />
+</vector>
